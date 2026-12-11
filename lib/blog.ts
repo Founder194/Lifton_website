@@ -3,17 +3,39 @@
 // title: ...
 // description: ...   (meta description, ~150 chars)
 // date: 2026-12-11
+// summary: ...        (2-3 sentence direct answer shown at the top; AI search quotes this)
 // cover: /blog/xyz.jpg  (optional)
 // draft: true           (optional, hides the post)
 // ---
 // Body supports: ## / ### headings, paragraphs, - lists, 1. lists, **bold**, *italic*,
 // [links](url), ![alt](src) images, > quotes and a line with only [[cta]] for the App Store box.
+// A section "## FAQ" made of "### Question" + answer paragraphs becomes FAQPage structured data.
 import fs from "node:fs";
 import path from "node:path";
 
 const DIR = path.join(process.cwd(), "content/blog");
 
-export type Post = { slug: string; title: string; description: string; date: string; cover?: string; draft: boolean; body: string; minutes: number };
+export type Faq = { q: string; a: string };
+export type Post = { slug: string; title: string; description: string; summary?: string; date: string; updated: string; cover?: string; draft: boolean; body: string; faqs: Faq[]; minutes: number };
+
+/** Markdown inline -> plain text (for structured data). */
+export function plain(md: string) {
+  return md.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*?([^*]+)\*\*?/g, "$1").replace(/\s+/g, " ").trim();
+}
+
+function faqsOf(body: string): Faq[] {
+  const m = body.match(/\n## (?:FAQ|Frequently asked questions)\s*\n([\s\S]*?)(?=\n## |$)/i);
+  if (!m) return [];
+  return m[1]
+    .split(/\n(?=### )/)
+    .map((chunk) => chunk.trim())
+    .filter((c) => c.startsWith("### "))
+    .map((c) => {
+      const [first, ...rest] = c.split("\n");
+      return { q: first.slice(4).trim(), a: plain(rest.join(" ")) };
+    })
+    .filter((f) => f.a);
+}
 
 function parse(file: string): Post {
   const raw = fs.readFileSync(path.join(DIR, file), "utf8");
@@ -29,10 +51,13 @@ function parse(file: string): Post {
     slug: file.replace(/\.md$/, ""),
     title: meta.title,
     description: meta.description,
+    summary: meta.summary || undefined,
     date: meta.date,
+    updated: meta.updated || meta.date,
     cover: meta.cover || undefined,
     draft: meta.draft === "true",
     body,
+    faqs: faqsOf(body),
     minutes: Math.max(2, Math.round(body.split(/\s+/).length / 220)),
   };
 }

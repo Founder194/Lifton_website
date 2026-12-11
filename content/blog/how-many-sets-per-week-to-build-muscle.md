@@ -1,6 +1,7 @@
 ---
 title: How Many Sets Per Week to Build Muscle? A Simple Answer
 description: How many sets per muscle per week you need to grow, what counts as a hard set, how many reps to do, and how to split it across the week.
+summary: Most lifters build muscle best with about 10 to 20 hard sets per muscle per week, split over at least two sessions. Each set should end close to failure, and the weight or reps should go up over time.
 date: 2026-12-11
 cover: /blog/lifton-suggested-weight.jpg
 ---
@@ -10,7 +11,7 @@ Here's what that means in practice, and how to make sure your sets actually coun
 
 ## What the research says
 
-A widely cited review of the research (Schoenfeld, Ogborn and Krieger, 2017) compared how much muscle people built with different weekly set counts. The main finding: **more weekly sets led to more growth**, and people doing **10 or more sets per muscle per week** grew more than those doing fewer than 5.
+A widely cited review of the research ([Schoenfeld, Ogborn and Krieger, 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/)) compared how much muscle people built with different weekly set counts. The main finding: **more weekly sets led to more growth**, and people doing **10 or more sets per muscle per week** grew more than those doing fewer than 5.
 
 That doesn't mean more is always better. At some point, extra sets just add fatigue. For most people, 10 to 20 is the useful range:
 
@@ -63,3 +64,17 @@ If you've been training consistently and still aren't growing, sets are only one
 Counting sets per muscle, spreading them across the week and remembering what you lifted last time is a lot to keep in your head. LiftON is your gym coach: it builds a plan for your goal and schedule, spreads your training across every muscle, and tells you what to lift on each set so you keep progressing.
 
 Want a quick example of a balanced workout for one muscle? See the [best shoulder exercises for wider shoulders](/blog/best-shoulder-exercises-for-wider-shoulders).
+
+## FAQ
+
+### How many sets per muscle per week should a beginner do?
+Beginners grow well with fewer sets, around 6 to 10 hard sets per muscle per week. Add sets gradually as progress slows.
+
+### Is 3 sets per exercise enough?
+Yes, if the sets are hard and the weekly total for each muscle reaches about 10 or more. Three sets of two or three exercises across the week usually gets you there.
+
+### Can too many sets stop muscle growth?
+Too many sets can add more fatigue than benefit, especially if sleep and food are poor. If you're doing over 20 sets for a muscle and not recovering, cut back.
+
+### Do warm-up sets count?
+No. Only count sets that are taken close to failure. Warm-up sets prepare you but are too easy to drive growth.

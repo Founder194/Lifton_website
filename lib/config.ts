@@ -29,3 +29,13 @@ export function storeLink(where: string) {
   u.searchParams.set("c", where);
   return u.toString();
 }
+
+/** Byline for blog posts. Set name/role/bio to a real person (the founder) for stronger trust signals in Google and AI search. */
+export const BLOG_AUTHOR = {
+  name: process.env.NEXT_PUBLIC_BLOG_AUTHOR ?? "The LiftON team",
+  role: process.env.NEXT_PUBLIC_BLOG_AUTHOR_ROLE ?? "Lifters who build LiftON",
+  bio:
+    process.env.NEXT_PUBLIC_BLOG_AUTHOR_BIO ??
+    "We are lifters who got tired of random workouts and stalled progress, so we built LiftON: a gym coach in your pocket that plans every workout and tells you what to lift each set.",
+  isPerson: !!process.env.NEXT_PUBLIC_BLOG_AUTHOR,
+};

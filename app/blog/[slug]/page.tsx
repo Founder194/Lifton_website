@@ -5,7 +5,7 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Markdown, BlogCta } from "@/components/Markdown";
 import { getPosts, getPost, formatDate } from "@/lib/blog";
-import { SITE } from "@/lib/config";
+import { SITE, BLOG_AUTHOR } from "@/lib/config";
 
 export function generateStaticParams() {
   return getPosts().map((p) => ({ slug: p.slug }));
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: p.title,
     description: p.description,
     alternates: { canonical: `/blog/${p.slug}` },
-    openGraph: { type: "article", title: p.title, description: p.description, publishedTime: p.date, ...(p.cover ? { images: [p.cover] } : {}) },
+    openGraph: { type: "article", title: p.title, description: p.description, publishedTime: p.date, modifiedTime: p.updated, ...(p.cover ? { images: [p.cover] } : {}) },
   };
 }
 
@@ -26,18 +26,35 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const p = getPost((await params).slug);
   if (!p) notFound();
   const more = getPosts().filter((x) => x.slug !== p.slug).slice(0, 3);
-  const ld = {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: p.title,
-    description: p.description,
-    datePublished: p.date,
-    dateModified: p.date,
-    mainEntityOfPage: `${SITE.url}/blog/${p.slug}`,
-    ...(p.cover ? { image: `${SITE.url}${p.cover}` } : {}),
-    author: { "@type": "Organization", name: SITE.name, url: SITE.url },
-    publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: `${SITE.url}/img/icon.png` } },
-  };
+  const org = { "@type": "Organization", name: SITE.name, url: SITE.url, logo: { "@type": "ImageObject", url: `${SITE.url}/img/icon.png` } };
+  const ld: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      headline: p.title,
+      description: p.summary ?? p.description,
+      datePublished: p.date,
+      dateModified: p.updated,
+      mainEntityOfPage: `${SITE.url}/blog/${p.slug}`,
+      ...(p.cover ? { image: `${SITE.url}${p.cover}` } : {}),
+      author: BLOG_AUTHOR.isPerson ? { "@type": "Person", name: BLOG_AUTHOR.name, jobTitle: BLOG_AUTHOR.role, description: BLOG_AUTHOR.bio } : org,
+      publisher: org,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Blog", item: `${SITE.url}/blog` },
+        { "@type": "ListItem", position: 2, name: p.title, item: `${SITE.url}/blog/${p.slug}` },
+      ],
+    },
+  ];
+  if (p.faqs.length)
+    ld.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: p.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    });
   return (
     <>
       <Nav />
@@ -45,11 +62,28 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
         <Link href="/blog" className="text-sm text-brand-soft hover:underline">← All articles</Link>
         <h1 className="mt-4 text-4xl font-bold leading-tight md:text-5xl">{p.title}</h1>
-        <p className="mt-3 text-sm text-muted">{formatDate(p.date)} · {p.minutes} min read · By the LiftON team</p>
+        <p className="mt-3 text-sm text-muted">
+          {p.updated !== p.date ? <>Updated {formatDate(p.updated)}</> : formatDate(p.date)} · {p.minutes} min read · By {BLOG_AUTHOR.name}
+        </p>
+        {p.summary && (
+          <div className="card mt-8 border-l-4 !border-l-[var(--blue)] p-6">
+            <p className="text-xs font-semibold uppercase tracking-widest text-brand-soft">Quick answer</p>
+            <p className="mt-2 text-[17px] leading-7 text-white">{p.summary}</p>
+          </div>
+        )}
         <article className="prose-lift mt-8">
           <Markdown source={p.body} />
         </article>
         <BlogCta />
+        <div className="card mt-10 flex gap-4 p-6">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/img/icon.png" alt="" className="h-12 w-12 shrink-0 rounded-xl" />
+          <div>
+            <p className="font-semibold">{BLOG_AUTHOR.name}</p>
+            <p className="text-sm text-brand-soft">{BLOG_AUTHOR.role}</p>
+            <p className="mt-2 text-sm text-muted">{BLOG_AUTHOR.bio}</p>
+          </div>
+        </div>
         {more.length > 0 && (
           <section className="mt-14">
             <h2 className="text-xl font-semibold">Keep reading</h2>

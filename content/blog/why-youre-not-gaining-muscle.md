@@ -1,6 +1,7 @@
 ---
 title: Why You're Not Gaining Muscle (Even Though You Train Hard)
 description: Training for months and still look the same? Here are the 6 real reasons lifters stop growing, and the simple fixes that get progress moving again.
+summary: Most lifters stop gaining muscle because their workouts are random, the weights never go up, and their sets stop too far from failure. Follow a plan, add a rep or a little weight over time, do 10+ hard sets per muscle per week and eat about 1.6 g of protein per kg of body weight a day.
 date: 2026-12-11
 cover: /blog/lifton-workout-plan.jpg
 ---
@@ -39,7 +40,7 @@ A quick test: on your last set, keep going with good form until you truly can't.
 
 ## 4. Not enough sets per muscle
 
-Some people train each muscle once a week with 3 or 4 sets total. That's usually not enough to keep growing after the beginner phase. A large review of the research (Schoenfeld and colleagues, 2017) found that doing **10 or more hard sets per muscle per week** led to more growth than doing fewer than 5.
+Some people train each muscle once a week with 3 or 4 sets total. That's usually not enough to keep growing after the beginner phase. A large review of the research ([Schoenfeld, Ogborn and Krieger, 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/)) found that doing **10 or more hard sets per muscle per week** led to more growth than doing fewer than 5.
 
 We wrote a full breakdown here: [how many sets per week you need to build muscle](/blog/how-many-sets-per-week-to-build-muscle).
 
@@ -56,7 +57,7 @@ Two common examples:
 
 Training is the signal. Growth happens when you recover. Three things matter most:
 
-- **Protein:** a well-known review (Morton and colleagues, 2018) found the benefit of protein for muscle gain levels off around **1.6 g per kg of body weight per day**. For a 80 kg (176 lb) lifter, that's about 130 g a day.
+- **Protein:** a well-known review ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)) found the benefit of protein for muscle gain levels off around **1.6 g per kg of body weight per day**. For a 80 kg (176 lb) lifter, that's about 130 g a day.
 - **Calories:** it's very hard to build muscle while eating too little. If your weight hasn't moved in months and you want size, you probably need to eat a bit more.
 - **Sleep:** aim for 7 to 9 hours. Short sleep makes every session worse.
 
@@ -78,3 +79,17 @@ Doing all of that in your head every session is the hard part. That's exactly wh
 - **Shows your progress** so you can see you're actually moving forward.
 
 Training hard is already the difficult part. Let LiftON handle the plan.
+
+## FAQ
+
+### Why am I not gaining muscle even though I go to the gym?
+The most common reasons are random workouts with no plan, lifting the same weights for months (no progressive overload), stopping sets far from failure, too few sets per muscle and not eating enough protein or calories.
+
+### How long does it take to see muscle growth?
+Most people notice changes in strength within a few weeks and visible size changes after about 2 to 3 months of consistent, progressive training.
+
+### Do I need to lift heavier every week?
+No. You need a trend that goes up over weeks: one more rep, a little more weight, or one more set. Small, steady increases are enough.
+
+### Can I build muscle without a workout plan?
+It's possible early on, but most lifters stall without one. A plan lets you repeat exercises long enough to make them harder over time, which is what drives growth.
