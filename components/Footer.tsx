@@ -19,6 +19,7 @@ export function Footer() {
         </div>
         <div className="space-y-2 text-sm text-muted">
           <p className="font-semibold text-white">Help</p>
+          <Link className="block hover:text-white" href="/blog">Blog</Link>
           <Link className="block hover:text-white" href="/support">Support</Link>
           <Link className="block hover:text-white" href="/#faq">FAQ</Link>
           <a className="block hover:text-white" href={`mailto:${SITE.supportEmail}`}>Contact</a>
