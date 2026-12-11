@@ -32,10 +32,10 @@ export function storeLink(where: string) {
 
 /** Byline for blog posts. Set name/role/bio to a real person (the founder) for stronger trust signals in Google and AI search. */
 export const BLOG_AUTHOR = {
-  name: process.env.NEXT_PUBLIC_BLOG_AUTHOR ?? "The LiftON team",
-  role: process.env.NEXT_PUBLIC_BLOG_AUTHOR_ROLE ?? "Lifters who build LiftON",
+  name: process.env.NEXT_PUBLIC_BLOG_AUTHOR ?? "Ronald",
+  role: process.env.NEXT_PUBLIC_BLOG_AUTHOR_ROLE ?? "Founder of LiftON · 5 years lifting",
   bio:
     process.env.NEXT_PUBLIC_BLOG_AUTHOR_BIO ??
-    "We are lifters who got tired of random workouts and stalled progress, so we built LiftON: a gym coach in your pocket that plans every workout and tells you what to lift each set.",
-  isPerson: !!process.env.NEXT_PUBLIC_BLOG_AUTHOR,
+    "I've been lifting for 5 years and spent too many of them on random workouts that went nowhere. I built LiftON to fix that: a gym coach in your pocket that plans every workout and tells you what to lift each set.",
+  isPerson: true,
 };
