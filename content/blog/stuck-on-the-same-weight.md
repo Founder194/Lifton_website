@@ -1,8 +1,9 @@
 ---
-title: Stuck on the Same Weight for Months? 7 Ways to Break a Lifting Plateau
+title: Stuck on the Same Weight for Months? 7 Fixes
 description: Bench, squat or curls stuck at the same weight for weeks? Here's how to tell why you've plateaued and 7 practical fixes that get the numbers moving again.
 summary: Most lifting plateaus come from not tracking lifts, jumping weight too fast, stopping sets too early, too little volume, or poor recovery. Log every set, progress reps before weight, take sets close to failure, do 10+ weekly sets per muscle, and eat and sleep enough. If a lift is still stuck after 3 to 4 weeks, change the rep range or swap in a similar exercise.
 date: 2026-12-13
+updated: 2026-12-20
 cover: /blog/lifton-progress.jpg
 ---
 You've been benching the same weight since summer. Every week you load the bar, grind out the same reps, and leave. You're not skipping sessions. You're just… stuck.

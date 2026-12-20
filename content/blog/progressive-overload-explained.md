@@ -1,8 +1,9 @@
 ---
-title: Progressive Overload Explained: How to Actually Use It (With Examples)
+title: Progressive Overload Explained (With Examples)
 description: Progressive overload is the reason muscles grow. Here's what it means, 4 simple ways to do it, a week-by-week example, and the mistakes that keep lifters stuck.
 summary: Progressive overload means making your training slightly harder over time so your muscles keep a reason to grow. The easiest way is double progression: pick a rep range like 8 to 12, add reps each session, and when you hit the top on every set, add a small amount of weight and start again at the bottom.
 date: 2026-12-13
+updated: 2026-12-20
 cover: /blog/lifton-suggested-weight.jpg
 ---
 If you've been lifting for a year or two and your numbers look the same as they did six months ago, there's a good chance one thing is missing: **progressive overload**.

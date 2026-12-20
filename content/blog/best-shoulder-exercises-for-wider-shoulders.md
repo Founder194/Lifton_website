@@ -1,8 +1,9 @@
 ---
-title: Best Shoulder Exercises for Wider Shoulders (Front, Side and Rear Delts)
+title: Best Shoulder Exercises for Wider Shoulders
 description: Your shoulders are 3 muscles and most people only train one. The best exercise for each head, sets and reps, and a simple shoulder workout for width.
 summary: For wider shoulders, train all 3 heads of the deltoid: a press for the front delt, lateral raises for the side delt (the one that adds width) and rear delt raises for the back. Do 3 to 4 sets each, take them close to failure, and add reps or weight over time.
 date: 2026-12-11
+updated: 2026-12-20
 cover: /blog/shoulders-3-heads.jpg
 ---
 If your shoulders aren't getting wider, the problem is usually not effort. It's that you're training one part of the shoulder and ignoring the other two.
