@@ -1,0 +1,78 @@
+---
+title: Lifting Weights but Not Losing Fat? 6 Reasons
+description: Lifting hard but the fat isn't moving? Here are the 6 most common reasons people don't lose fat while weight training, and the simple changes that fix them.
+summary: Most people who lift but don't lose fat are eating about as much as they burn, often without realizing it. Lifting builds and keeps muscle, but fat loss comes from a calorie deficit. Track your food for 2 weeks, eat a bit less than you burn, keep protein high (about 1.6 g per kg of body weight a day), keep lifting hard, and walk more. Aim to lose about 0.5 to 1% of your body weight per week.
+date: 2026-12-20
+cover: /blog/lifton-workout-plan.jpg
+---
+You lift four times a week. You're getting stronger. But the belly is still there, and the scale has barely moved in months.
+
+This is one of the most common frustrations in the gym, and it's almost never because lifting "doesn't work" for fat loss. Lifting does its job. It's usually something outside the gym.
+
+## First: what lifting does (and doesn't) do for fat loss
+
+Lifting **builds and keeps muscle**. That's huge for how you look once the fat comes off, and it helps you keep muscle while dieting.
+
+But fat loss mostly comes from one thing: **eating a bit less than you burn**, consistently, for weeks. A hard lifting session burns less than most people think. If your eating stays the same, the fat usually does too.
+
+## 6 reasons you're lifting but not losing fat
+
+### 1. You're eating at maintenance without knowing it
+
+Most people underestimate how much they eat. Oils, sauces, drinks, snacks and "healthy" foods add up fast. If you've never tracked, you're guessing.
+
+**Fix:** track everything you eat for 2 weeks. Not forever, just long enough to see the real numbers.
+
+### 2. You "earn" food after workouts
+
+A big post-gym meal or a weekend that undoes the week is the classic trap. The workout burns a few hundred calories; the reward meal can easily be more than that.
+
+### 3. Protein is too low
+
+Protein keeps you full and protects your muscle while you're in a deficit. A good target is about **1.6 g per kg of body weight per day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)). For a 200 lb (91 kg) lifter, that's around 145 g a day.
+
+### 4. You're barely moving outside the gym
+
+An hour of lifting is great, but the other 23 hours matter too. Daily steps make a big difference to how much you burn. Walking more is the easiest fat-loss tool there is.
+
+### 5. Your workouts aren't progressing
+
+If you lift the same weights every week, you're not giving your body a reason to build or keep muscle while you diet. Keep trying to add a rep or a little weight over time. See [progressive overload explained](/blog/progressive-overload-explained).
+
+### 6. You're judging too soon (or by the scale only)
+
+Body weight jumps around day to day with water, salt and food. Look at the weekly average, plus your waist measurement and photos every 4 weeks. A healthy pace is about **0.5 to 1% of your body weight per week**.
+
+## A simple fat-loss setup for lifters
+
+1. Keep lifting 3 to 5 times a week with a real plan.
+2. Track your food and eat a bit less than you burn.
+3. Hit your protein every day.
+4. Walk more: add steps every week.
+5. Check the weekly average weight and your waist, not the daily number.
+6. Adjust if nothing moves for 2 to 3 weeks: eat a little less or move a little more.
+
+## Train and eat with one plan
+
+Most lifters fail at fat loss because training and food live in different places, or food isn't tracked at all. LiftON is your gym coach, like a personal trainer in your pocket: it plans your workouts so you keep your muscle, and it tracks your calories and protein (you can even scan a meal with your camera), so the fat actually comes off and the muscle underneath shows.
+
+[[cta]]
+
+If you've been going for months with nothing to show for it, also read [6 months at the gym and no results](/blog/gym-6-months-no-results).
+
+## FAQ
+
+### Why am I lifting weights but not losing fat?
+Most often because you're eating about as much as you burn. Lifting builds and keeps muscle, but fat loss needs a calorie deficit over several weeks.
+
+### Can you lose fat just by lifting weights?
+Lifting helps, but on its own it usually doesn't create a big enough calorie gap. Combine it with eating a bit less and walking more.
+
+### How fast should I lose fat while lifting?
+About 0.5 to 1% of your body weight per week is a good pace that lets you keep your muscle and strength.
+
+### Should I do cardio or lift weights to lose fat?
+Both help, but for how you look at the end, lifting is the priority because it keeps your muscle. Add walking or easy cardio for extra calorie burn.
+
+### Why is my weight going up when I started lifting?
+In the first weeks, more water and food in the muscles can raise the scale a little. Look at the weekly average and your waist over a month before judging.
