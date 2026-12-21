@@ -1,18 +1,34 @@
 "use client";
 import Image from "next/image";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { AppStoreButton } from "@/components/Buttons";
 import { storeLink } from "@/lib/config";
+import { track } from "@/components/Analytics";
+import { WaitlistForm } from "@/components/Forms";
 
 // TikTok / Instagram / Facebook in-app browsers: App Store links often fail there, Safari opens them fine.
 const IN_APP = /musical_ly|BytedanceWebview|TikTok|Instagram|FBAN|FBAV/i;
 
 const noop = () => () => {};
 const detect = () => IN_APP.test(navigator.userAgent) || new URLSearchParams(location.search).has("inapp");
+// The app is iPhone only: Android phones get the waitlist instead of a dead App Store link.
+const detectAndroid = () => /Android/i.test(navigator.userAgent) || new URLSearchParams(location.search).has("android");
 
 export function GoClient() {
   const inApp = useSyncExternalStore(noop, detect, () => false);
+  const android = useSyncExternalStore(noop, detectAndroid, () => false);
   const [hint, setHint] = useState(true);
+  useEffect(() => { if (android) track("android_waitlist_view", { where: "tiktok_bio", in_app: inApp }); }, [android, inApp]);
+
+  if (android) return (
+    <main className="relative flex min-h-dvh flex-col items-center justify-center px-6 text-center">
+      <Image src="/img/icon.png" alt="" width={96} height={96} className="h-24 w-24 rounded-[22px]" priority />
+      <h1 className="font-display mt-6 text-5xl font-bold italic leading-none">LiftON <span className="glow-text">Gym</span></h1>
+      <p className="mt-4 max-w-xs text-lg font-semibold">On iPhone now. Android is coming soon.</p>
+      <p className="mt-2 max-w-xs text-muted">Leave your email and we&apos;ll tell you the day it lands on Google Play.</p>
+      <div className="mt-8 flex w-full justify-center"><WaitlistForm source="tiktok_bio_android" /></div>
+    </main>
+  );
 
   return (
     <main className="relative flex min-h-dvh flex-col items-center justify-center px-6 text-center">
