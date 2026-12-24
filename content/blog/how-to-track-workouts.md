@@ -1,6 +1,6 @@
 ---
-title: How to Track Your Workouts (and Why It Matters)
-description: Tracking your workouts is the simplest way to keep making progress in the gym. Here's what to write down, how to use it to beat last week, and the easiest ways to do it.
+title: How to Track Workout Progress at the Gym
+description: How to track your gym sessions: what to log every set, how to use it to beat last week, and the easiest ways to track workouts.
 summary: Tracking your workouts means writing down the exercise, weight and reps of every set so you can beat your last session on purpose. It's the simplest way to apply progressive overload and avoid plateaus. Log every working set, check last week's numbers before each set, aim to add one rep or a small amount of weight, and review your progress every 4 weeks.
 date: 2026-12-20
 cover: /blog/lifton-suggested-weight.jpg

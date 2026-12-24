@@ -1,6 +1,6 @@
 ---
-title: Deload Week: What It Is and When to Take One
-description: What is a deload week, do you need one, and how do you do it? A simple guide for lifters who feel beat up, stuck or tired, with an example deload you can use this week.
+title: What Is a Deload Week? (Deload vs Week Off)
+description: What a deload week is, when you need one, and whether a deload or a week off is better. With an example deload you can use this week.
 summary: A deload is a planned lighter week of training, usually with about half the sets and a bit less weight, to let fatigue drop so you can keep progressing. Most lifters 1 to 3 years in benefit from one every 6 to 10 weeks, or whenever several lifts go backwards, joints ache and motivation drops at the same time. Keep the same exercises, cut the volume, and come back the week after to beat your old numbers.
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg

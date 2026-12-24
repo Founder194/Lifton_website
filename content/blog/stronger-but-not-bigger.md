@@ -1,6 +1,6 @@
 ---
-title: Getting Stronger but Not Bigger? Here's Why
-description: Your lifts are going up but your muscles look the same? Here's why strength and size don't always grow together, and 6 changes that turn strength into visible muscle.
+title: Stronger but Not Bigger? 6 Reasons and Fixes
+description: Your lifts go up but your muscles look the same? Why strength and size don't always grow together, and 6 fixes for visible muscle.
 summary: You can get stronger without getting bigger when most of your training is very low reps, your weekly sets per muscle are low, or you aren't eating enough. Early strength gains also come largely from your nervous system getting better at the lift. To turn strength into size, do 10+ hard sets per muscle per week, spend most sets in the 6 to 15 rep range, add isolation work, and eat enough calories and protein.
 date: 2026-12-20
 cover: /blog/lifton-progress.jpg
