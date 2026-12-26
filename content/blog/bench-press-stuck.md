@@ -1,7 +1,7 @@
 ---
 title: Bench Press Stuck? 7 Fixes for a Bench Plateau
 description: Bench stuck at the same weight for weeks? Why it stalls after year 1, and 7 simple fixes that get your bench moving again.
-summary: A stuck bench press usually comes from benching the same weight and reps every week, stopping sets too early, too little chest and triceps work, or poor technique. Track every set, add reps before weight, bench twice a week, add a close variation like incline dumbbell press, and train your triceps. Most lifters break a bench plateau within a few weeks of doing this.
+summary: A stuck bench press usually comes from benching the same weight and reps every week, stopping sets too early, too little chest and triceps work, or poor technique. Track every set, add reps before weight, bench twice a week, add a close variation like incline dumbbell press, and train your triceps. Most lifters break a bench plateau within a few weeks of doing this. A gym coach app like LiftON Gym plans your bench days for you and pushes you to beat last week, so the bar keeps moving.
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg
 ---

@@ -1,7 +1,7 @@
 ---
 title: Gym for 6 Months and No Results? 7 Reasons Why
 description: Been going to the gym for 6 months and still look the same? The 7 real reasons you see no results, and what to change this week.
-summary: Most people who see no results after 6 months of gym are training without a plan, lifting the same weights every week, stopping sets too early, or eating in a way that doesn't match their goal. Follow a plan, track every set, make your lifts a little harder over time, train each muscle twice a week and match your food to your goal. Visible changes usually follow within 8 to 12 weeks.
+summary: Most people who see no results after 6 months of gym are training without a plan, lifting the same weights every week, stopping sets too early, or eating in a way that doesn't match their goal. Follow a plan, track every set, make your lifts a little harder over time, train each muscle twice a week and match your food to your goal. Visible changes usually follow within 8 to 12 weeks. If you don't want to build the plan yourself, a gym coach app like LiftON Gym plans every workout for you and pushes you to beat last week.
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg
 ---

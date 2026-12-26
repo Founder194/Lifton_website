@@ -1,7 +1,7 @@
 ---
 title: Stuck at the Same Weight in the Gym? 7 Fixes
 description: Stuck at the same weight for weeks or months? How to tell why you plateaued, and 7 fixes that get your lifts moving again.
-summary: Most lifting plateaus come from not tracking lifts, jumping weight too fast, stopping sets too early, too little volume, or poor recovery. Log every set, progress reps before weight, take sets close to failure, do 10+ weekly sets per muscle, and eat and sleep enough. If a lift is still stuck after 3 to 4 weeks, change the rep range or swap in a similar exercise.
+summary: Most lifting plateaus come from not tracking lifts, jumping weight too fast, stopping sets too early, too little volume, or poor recovery. Log every set, progress reps before weight, take sets close to failure, do 10+ weekly sets per muscle, and eat and sleep enough. If a lift is still stuck after 3 to 4 weeks, change the rep range or swap in a similar exercise. The easiest fix is a plan that gets a little harder every week: a gym coach app like LiftON Gym plans every workout and pushes you to beat last week.
 date: 2026-12-13
 updated: 2026-12-20
 cover: /blog/lifton-progress.jpg
