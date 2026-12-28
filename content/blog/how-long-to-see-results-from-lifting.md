@@ -1,9 +1,11 @@
 ---
 title: How Long Does It Take to See Results From Lifting?
 description: How long until lifting weights shows? A realistic timeline from week 1 to month 12 for strength, muscle and fat loss, plus what speeds it up and what slows it down.
-summary: Most people feel stronger within 2 to 4 weeks of lifting, notice small visible changes after 6 to 8 weeks, and see clear changes others notice after about 3 to 6 months of consistent, progressive training with the right food. Following a plan, making lifts slightly harder over time and eating for your goal are what decide how fast it happens.
+summary: Most people feel stronger within 2 to 4 weeks of lifting, notice small visible changes after 6 to 8 weeks, and see clear changes others notice after about 3 to 6 months of consistent, progressive training with the right food. Following a plan, making lifts slightly harder over time and eating for your goal are what decide how fast it happens. A gym coach app like LiftON Gym plans every workout and tells you what to lift each set, so every week moves you forward.
 date: 2026-12-20
 cover: /blog/lifton-progress.jpg
+related: gym-6-months-no-results, stronger-but-not-bigger, progressive-overload-explained
+updated: 2026-12-28
 ---
 "How long until I actually see something?" is the question every lifter asks, usually right around the time they're thinking about quitting.
 
@@ -65,7 +67,7 @@ If your lifts are going up and at least one of the others is moving in the right
 
 ## Make every week count
 
-The difference between "results in 3 months" and "same body after a year" is almost always a plan and steady progression. LiftON is your gym coach, like a personal trainer in your pocket: it plans your workouts, keeps every set, tracks your food and shows your progress, so you can see it working long before the mirror does.
+The difference between "results in 3 months" and "same body after a year" is almost always a plan and steady progression. LiftON Gym is your gym coach, like a personal trainer in your pocket: it plans your workouts, keeps every set, tracks your food and shows your progress, so you can see it working long before the mirror does.
 
 [[cta]]
 

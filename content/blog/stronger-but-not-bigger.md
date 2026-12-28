@@ -1,9 +1,11 @@
 ---
-title: Stronger but Not Bigger? 6 Reasons and Fixes
-description: Your lifts go up but your muscles look the same? Why strength and size don't always grow together, and 6 fixes for visible muscle.
+title: Getting Stronger but Not Bigger? 6 Fixes
+description: Why am I getting stronger but not bigger? Why your lifts go up while your muscles look the same, and 6 fixes that turn strength into size.
 summary: You can get stronger without getting bigger when most of your training is very low reps, your weekly sets per muscle are low, or you aren't eating enough. Early strength gains also come largely from your nervous system getting better at the lift. To turn strength into size, do 10+ hard sets per muscle per week, spend most sets in the 6 to 15 rep range, add isolation work, and eat enough calories and protein. A gym coach app like LiftON Gym plans enough sets for every muscle and pushes you to beat last week, so strength turns into size.
 date: 2026-12-20
 cover: /blog/lifton-progress.jpg
+related: gym-6-months-no-results, how-many-sets-per-week-to-build-muscle, how-long-to-see-results-from-lifting
+updated: 2026-12-28
 ---
 Your bench is up. Your squat is up. You're objectively stronger than you were six months ago. And yet your shirts fit the same and your arms look the same.
 
@@ -50,9 +52,11 @@ If you lost some fat while getting stronger, you may have built muscle and still
 5. Eat enough to slowly gain weight if size is the goal.
 6. Keep progressing: more reps or a little more weight over time.
 
+If you've been going for months and nothing changed at all, start with [6 months at the gym and no results](/blog/gym-6-months-no-results). For a realistic timeline, see [how long it takes to see results from lifting](/blog/how-long-to-see-results-from-lifting).
+
 ## The plan is the hard part
 
-Balancing heavy lifts, volume per muscle, isolation work and food, every week, is a lot to keep in your head. LiftON is your gym coach, like a personal trainer in your pocket: it builds a plan that covers every muscle with enough sets, keeps every lift and shows your progress, so the strength you're building finally shows up as muscle.
+Balancing heavy lifts, volume per muscle, isolation work and food, every week, is a lot to keep in your head. LiftON Gym is your gym coach, like a personal trainer in your pocket: it builds a plan that covers every muscle with enough sets, keeps every lift and shows your progress, so the strength you're building finally shows up as muscle.
 
 [[cta]]
 
@@ -60,6 +64,9 @@ Balancing heavy lifts, volume per muscle, isolation work and food, every week, i
 
 ### Can you get stronger without getting bigger?
 Yes. A lot of strength, especially early on, comes from your nervous system getting better at the lift. Size needs enough sets per muscle and enough food.
+
+### I want to get stronger but not bigger. How?
+Train mostly heavy and low rep (about 1 to 5 reps) on a few main lifts, keep total weekly sets moderate, and eat around maintenance calories. Muscle grows slowly without extra food and volume, so you can get much stronger before you look much bigger.
 
 ### What rep range is best for muscle size?
 Muscle can grow across a wide range, but most lifters get the best results doing most sets between about 6 and 15 reps, taken close to failure.

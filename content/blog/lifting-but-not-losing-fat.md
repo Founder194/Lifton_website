@@ -1,9 +1,11 @@
 ---
-title: Lifting Weights but Not Losing Fat? 6 Reasons
-description: Lifting hard but the fat isn't moving? Here are the 6 most common reasons people don't lose fat while weight training, and the simple changes that fix them.
-summary: Most people who lift but don't lose fat are eating about as much as they burn, often without realizing it. Lifting builds and keeps muscle, but fat loss comes from a calorie deficit. Track your food for 2 weeks, eat a bit less than you burn, keep protein high (about 1.6 g per kg of body weight a day), keep lifting hard, and walk more. Aim to lose about 0.5 to 1% of your body weight per week.
+title: Lifting Weights but Not Losing Weight? 6 Reasons
+description: Working out but not losing weight? Why lifting weights alone often doesn't move the scale, and 6 fixes to lose fat while you build muscle.
+summary: Most people who lift but don't lose fat are eating about as much as they burn, often without realizing it. Lifting builds and keeps muscle, but fat loss comes from a calorie deficit. Track your food for 2 weeks, eat a bit less than you burn, keep protein high (about 1.6 g per kg of body weight a day), keep lifting hard, and walk more. Aim to lose about 0.5 to 1% of your body weight per week. A gym coach app like LiftON Gym plans your workouts and tracks your calories and protein in one place, so the fat comes off while you keep your muscle.
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg
+related: gym-6-months-no-results, how-long-to-see-results-from-lifting, stronger-but-not-bigger
+updated: 2026-12-28
 ---
 You lift four times a week. You're getting stronger. But the belly is still there, and the scale has barely moved in months.
 
@@ -43,6 +45,12 @@ If you lift the same weights every week, you're not giving your body a reason to
 
 Body weight jumps around day to day with water, salt and food. Look at the weekly average, plus your waist measurement and photos every 4 weeks. A healthy pace is about **0.5 to 1% of your body weight per week**.
 
+## Losing fat but the scale isn't moving?
+
+If your clothes fit looser and your waist is smaller but your weight is the same, you're probably losing fat and gaining a little muscle at the same time. That's common for people new to lifting, or back after a break. It's a good result, not a failure.
+
+If you're working out and dieting and *nothing* moves (scale, waist and photos) for 3 weeks, you're most likely eating more than you think. Weigh and log your food for 2 weeks, including drinks, oils and weekend meals, before you cut more.
+
 ## A simple fat-loss setup for lifters
 
 1. Keep lifting 3 to 5 times a week with a real plan.
@@ -54,7 +62,7 @@ Body weight jumps around day to day with water, salt and food. Look at the weekl
 
 ## Train and eat with one plan
 
-Most lifters fail at fat loss because training and food live in different places, or food isn't tracked at all. LiftON is your gym coach, like a personal trainer in your pocket: it plans your workouts so you keep your muscle, and it tracks your calories and protein (you can even scan a meal with your camera), so the fat actually comes off and the muscle underneath shows.
+Most lifters fail at fat loss because training and food live in different places, or food isn't tracked at all. LiftON Gym is your gym coach, like a personal trainer in your pocket: it plans your workouts so you keep your muscle, and it tracks your calories and protein (you can even scan a meal with your camera), so the fat actually comes off and the muscle underneath shows.
 
 [[cta]]
 

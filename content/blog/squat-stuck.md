@@ -1,9 +1,11 @@
 ---
 title: Squat Stuck? How to Break a Squat Plateau
 description: Squat stuck at the same weight for weeks? Here's why squats stall for lifters 1 to 3 years in, and 7 practical fixes to get the bar (and your legs) moving again.
-summary: A stuck squat usually comes from squatting the same weight and reps every week, jumping weight too fast, inconsistent depth, weak bracing, or too little leg volume. Track every set, add reps before weight, squat twice a week, keep the same depth every rep, and add a close variation like pause squats or front squats. Most squat plateaus break within a few weeks.
+summary: A stuck squat usually comes from squatting the same weight and reps every week, jumping weight too fast, inconsistent depth, weak bracing, or too little leg volume. Track every set, add reps before weight, squat twice a week, keep the same depth every rep, and add a close variation like pause squats or front squats. Most squat plateaus break within a few weeks. A gym coach app like LiftON Gym plans your leg days and pushes you to beat last week, so your squat keeps moving.
 date: 2026-12-20
 cover: /blog/lifton-progress.jpg
+related: bench-press-stuck, stuck-on-the-same-weight, deload-week
+updated: 2026-12-28
 ---
 Leg day comes around, you load the same weight you squatted last month, grind out the same reps and call it a day. Your squat hasn't moved in weeks, and your legs don't look any bigger either.
 
@@ -51,6 +53,8 @@ Keep the variation for 6 to 8 weeks and progress it like your main squat.
 
 Legs are big muscles and need food and sleep to grow. Aim for about **1.6 g of protein per kg of body weight per day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)), enough calories to fuel training, and 7 to 9 hours of sleep. Always squat heavy with safety pins or a spotter.
 
+Bench stuck as well? See [how to break a bench press plateau](/blog/bench-press-stuck).
+
 ## When is it really a plateau?
 
 If your squat hasn't gone up in weight or reps for **3 to 4 weeks** while you're tracking, sleeping and eating well, change one thing from the list. Changing everything at once makes it impossible to know what worked. If every lift is stuck, read [stuck on the same weight for months](/blog/stuck-on-the-same-weight).
@@ -59,7 +63,7 @@ If your squat hasn't gone up in weight or reps for **3 to 4 weeks** while you're
 
 A stuck squat is usually a sign that your legs look the same as they did months ago. That's the part that matters.
 
-LiftON is your gym coach, like a personal trainer in your pocket. It plans every leg day, keeps every set and shows your progress, so each workout builds on the last one instead of repeating it.
+LiftON Gym is your gym coach, like a personal trainer in your pocket. It plans every leg day, keeps every set and shows your progress, so each workout builds on the last one instead of repeating it.
 
 [[cta]]
 

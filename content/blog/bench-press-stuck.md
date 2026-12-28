@@ -1,9 +1,11 @@
 ---
-title: Bench Press Stuck? 7 Fixes for a Bench Plateau
-description: Bench stuck at the same weight for weeks? Why it stalls after year 1, and 7 simple fixes that get your bench moving again.
+title: Bench Stuck? How to Break a Bench Press Plateau
+description: Bench press stuck at the same weight? Why your bench stalls after year 1, how to beat your sticking point, and 7 fixes to break a bench plateau.
 summary: A stuck bench press usually comes from benching the same weight and reps every week, stopping sets too early, too little chest and triceps work, or poor technique. Track every set, add reps before weight, bench twice a week, add a close variation like incline dumbbell press, and train your triceps. Most lifters break a bench plateau within a few weeks of doing this. A gym coach app like LiftON Gym plans your bench days for you and pushes you to beat last week, so the bar keeps moving.
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg
+related: stuck-on-the-same-weight, squat-stuck, stronger-but-not-bigger
+updated: 2026-12-28
 ---
 Monday is chest day. You load the same plates you loaded last month, get the same 6 or 7 reps, and rack it. Your bench hasn't moved since summer, and your chest doesn't look any different either.
 
@@ -55,15 +57,25 @@ If your last rep is as fast as your first, the set was too easy to force any cha
 - **Protein:** about **1.6 g per kg of body weight per day** is where the muscle benefit levels off, according to [Morton and colleagues (2018)](https://pubmed.ncbi.nlm.nih.gov/28698222/).
 - **Calories and sleep:** a bench rarely goes up while you're under-eating or sleeping 5 hours a night.
 
+## Where does the bar stop? Fix your sticking point
+
+Watch where the bar slows down on your hardest reps. That spot tells you what to train.
+
+- **Just off the chest:** usually chest strength and leg drive. Add paused bench reps (a 1 to 2 second stop on the chest) and keep your feet planted and pushing.
+- **Halfway up:** often shoulders and chest together. Add incline dumbbell press and bench with a slightly narrower grip.
+- **Near lockout:** almost always triceps. Add close-grip bench, dips or heavy triceps pushdowns.
+
+Pick one variation for your weak spot and run it for 4 to 6 weeks before judging it.
+
 ## How long should a bench plateau last?
 
-If your bench hasn't moved in weight or reps for **3 to 4 weeks**, treat it as a plateau and change one thing from the list above. Most lifters see it move again within a few weeks. For plateaus on every lift, not just bench, read [stuck on the same weight for months](/blog/stuck-on-the-same-weight).
+If your bench hasn't moved in weight or reps for **3 to 4 weeks**, treat it as a plateau and change one thing from the list above. Most lifters see it move again within a few weeks. For plateaus on every lift, not just bench, read [stuck on the same weight for months](/blog/stuck-on-the-same-weight). Squat stuck too? See [how to break a squat plateau](/blog/squat-stuck).
 
 ## The real goal isn't a number
 
 Nobody gets stuck on bench because they care about the number. They care because a stuck bench usually means a chest that looks the same as it did six months ago.
 
-That's why we built LiftON. It's your gym coach, like a personal trainer in your pocket: it plans every workout, keeps every set and shows your progress, and it suggests what to try next time so each session is a step forward. You just show up and follow the plan, and your chest finally starts to change.
+That's why we built LiftON Gym. It's your gym coach, like a personal trainer in your pocket: it plans every workout, keeps every set and shows your progress, and it suggests what to try next time so each session is a step forward. You just show up and follow the plan, and your chest finally starts to change.
 
 [[cta]]
 
@@ -77,6 +89,9 @@ Twice a week works well for most lifters: one heavier day (5 to 8 reps) and one 
 
 ### How much should I add to my bench each week?
 Usually nothing on the bar. Add reps first, and only add the smallest jump in weight once you hit the top of your rep range on every set.
+
+### How do I fix my bench press sticking point?
+Find where the bar slows down. Stuck off the chest: paused bench reps. Stuck halfway: incline dumbbell press. Stuck near lockout: close-grip bench and more triceps work. Run one fix for 4 to 6 weeks.
 
 ### Should I do incline or flat bench to break a plateau?
 Keep the flat bench and add incline dumbbell press as a second exercise. It trains the same muscles from another angle and often helps the flat bench move again.

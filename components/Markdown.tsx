@@ -31,14 +31,14 @@ function inline(text: string, key = 0): React.ReactNode[] {
   return out;
 }
 
-export function BlogCta() {
+export function BlogCta({ where = "blog" }: { where?: string }) {
   return (
     <div className="card my-10 flex flex-col items-start gap-5 p-7 md:flex-row md:items-center md:justify-between">
       <div>
-        <p className="font-display text-3xl font-bold italic leading-none">Stop guessing. Let LiftON plan it.</p>
-        <p className="mt-2 text-sm text-muted">LiftON is your gym coach: it builds every workout for your goal and tells you what to lift each set. Free on iPhone.</p>
+        <p className="font-display text-3xl font-bold italic leading-none">Stop guessing. Let LiftON Gym plan it.</p>
+        <p className="mt-2 text-sm text-muted">LiftON Gym is your gym coach: it builds every workout for your goal and tells you exactly how much to lift each set. Free on iPhone.</p>
       </div>
-      <AppStoreButton where="blog" className="shrink-0" />
+      <AppStoreButton where={where} className="shrink-0" />
     </div>
   );
 }

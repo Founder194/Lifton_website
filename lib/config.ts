@@ -5,7 +5,7 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lifton.app",
   tagline: "Gym workout planner & AI meal scanner",
   description:
-    "LiftON builds your gym workout each day, scans your meals with your camera and tracks your progress. One plan for training and nutrition. Free on iPhone.",
+    "LiftON Gym is your gym coach: it plans every workout, tells you how much to lift each set, tracks calories with a meal scan and shows your progress. Free on iPhone.",
   // Real App Store page. Once the AppsFlyer OneLink exists, set NEXT_PUBLIC_APP_STORE_URL to it in Vercel.
   appStore:
     process.env.NEXT_PUBLIC_APP_STORE_URL ??

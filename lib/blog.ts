@@ -6,6 +6,7 @@
 // summary: ...        (2-3 sentence direct answer shown at the top; AI search quotes this)
 // cover: /blog/xyz.jpg  (optional)
 // draft: true           (optional, hides the post)
+// related: slug-a, slug-b, slug-c  (optional, the 'Keep reading' links; else the newest posts)
 // ---
 // Body supports: ## / ### headings, paragraphs, - lists, 1. lists, **bold**, *italic*,
 // [links](url), ![alt](src) images, > quotes and a line with only [[cta]] for the App Store box.
@@ -16,7 +17,7 @@ import path from "node:path";
 const DIR = path.join(process.cwd(), "content/blog");
 
 export type Faq = { q: string; a: string };
-export type Post = { slug: string; title: string; description: string; summary?: string; date: string; updated: string; cover?: string; draft: boolean; body: string; faqs: Faq[]; minutes: number };
+export type Post = { slug: string; title: string; description: string; summary?: string; date: string; updated: string; cover?: string; draft: boolean; related: string[]; body: string; faqs: Faq[]; minutes: number };
 
 /** Markdown inline -> plain text (for structured data). */
 export function plain(md: string) {
@@ -56,6 +57,7 @@ function parse(file: string): Post {
     updated: meta.updated || meta.date,
     cover: meta.cover || undefined,
     draft: meta.draft === "true",
+    related: (meta.related || "").split(",").map((s) => s.trim()).filter(Boolean),
     body,
     faqs: faqsOf(body),
     minutes: Math.max(2, Math.round(body.split(/\s+/).length / 220)),

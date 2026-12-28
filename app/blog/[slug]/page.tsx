@@ -5,7 +5,7 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Markdown, BlogCta } from "@/components/Markdown";
 import { getPosts, getPost, formatDate } from "@/lib/blog";
-import { SITE, BLOG_AUTHOR } from "@/lib/config";
+import { SITE, BLOG_AUTHOR, storeLink } from "@/lib/config";
 
 export function generateStaticParams() {
   return getPosts().map((p) => ({ slug: p.slug }));
@@ -14,8 +14,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPost((await params).slug);
   if (!p) return {};
+  // "| LiftON Gym" matches the App Store name; fall back to "| LiftON" when the title would pass ~62 chars (Google/Bing cut it).
+  const full = `${p.title} | LiftON Gym`;
   return {
-    title: p.title,
+    title: { absolute: full.length <= 62 ? full : `${p.title} | LiftON` },
     description: p.description,
     alternates: { canonical: `/blog/${p.slug}` },
     openGraph: { type: "article", title: p.title, description: p.description, publishedTime: p.date, modifiedTime: p.updated, ...(p.cover ? { images: [p.cover] } : {}) },
@@ -25,7 +27,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
   const p = getPost((await params).slug);
   if (!p) notFound();
-  const more = getPosts().filter((x) => x.slug !== p.slug).slice(0, 3);
+  const all = getPosts().filter((x) => x.slug !== p.slug);
+  const picked = p.related.map((s) => all.find((x) => x.slug === s)).filter((x): x is NonNullable<typeof x> => !!x);
+  const more = [...picked, ...all.filter((x) => !picked.includes(x))].slice(0, 3);
   const org = { "@type": "Organization", name: SITE.name, url: SITE.url, logo: { "@type": "ImageObject", url: `${SITE.url}/img/icon.png` } };
   const ld: Record<string, unknown>[] = [
     {
@@ -69,12 +73,15 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <div className="card mt-8 border-l-4 !border-l-[var(--blue)] p-6">
             <p className="text-xs font-semibold uppercase tracking-widest text-brand-soft">Quick answer</p>
             <p className="mt-2 text-[17px] leading-7 text-white">{p.summary}</p>
+            <a href={storeLink("blog_top")} target="_blank" rel="noopener" data-track="app_store_click" data-where="blog_top" className="mt-4 inline-block text-sm font-semibold text-brand-soft hover:underline">
+              Get LiftON Gym free on iPhone: it tells you what to lift every set →
+            </a>
           </div>
         )}
         <article className="prose-lift mt-8">
           <Markdown source={p.body} />
         </article>
-        <BlogCta />
+        <BlogCta where="blog_end" />
         <div className="card mt-10 flex gap-4 p-6">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/img/icon.png" alt="" className="h-12 w-12 shrink-0 rounded-xl" />

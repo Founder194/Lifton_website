@@ -1,10 +1,11 @@
 ---
-title: Stuck at the Same Weight in the Gym? 7 Fixes
-description: Stuck at the same weight for weeks or months? How to tell why you plateaued, and 7 fixes that get your lifts moving again.
+title: Stuck at the Same Weight for Months? 7 Fixes
+description: Lifting the same weight for months? Why you're stuck at the same weight in the gym, how to tell if it's a real plateau, and 7 fixes that work.
 summary: Most lifting plateaus come from not tracking lifts, jumping weight too fast, stopping sets too early, too little volume, or poor recovery. Log every set, progress reps before weight, take sets close to failure, do 10+ weekly sets per muscle, and eat and sleep enough. If a lift is still stuck after 3 to 4 weeks, change the rep range or swap in a similar exercise. The easiest fix is a plan that gets a little harder every week: a gym coach app like LiftON Gym plans every workout and pushes you to beat last week.
 date: 2026-12-13
-updated: 2026-12-20
+updated: 2026-12-28
 cover: /blog/lifton-progress.jpg
+related: bench-press-stuck, squat-stuck, gym-6-months-no-results
 ---
 You've been benching the same weight since summer. Every week you load the bar, grind out the same reps, and leave. You're not skipping sessions. You're just… stuck.
 
@@ -14,7 +15,11 @@ This is the most common place to be after 1 to 3 years of lifting. The fast begi
 
 Look at the last 4 weeks of a lift, not the last session. A bad day happens. A plateau is when **the same exercise hasn't gone up in weight or reps for 3 to 4 weeks in a row**.
 
+Stuck at the same weight for only 1 or 2 weeks? That's not a plateau yet. Sleep, stress and food change from week to week. Keep going and look again after week 4.
+
 If you can't answer that question because you don't have the numbers, that's your answer already. Start with fix number one.
+
+Stuck on one lift in particular? Read the guides for a [stuck bench press](/blog/bench-press-stuck) and a [stuck squat](/blog/squat-stuck). If your weights go up but your body doesn't change, read [stronger but not bigger](/blog/stronger-but-not-bigger).
 
 ## 1. Track every set
 
@@ -66,9 +71,9 @@ If everything feels heavy, your joints ache and several lifts are going backward
 
 Most plateaus aren't about strength. They're about **missing information**. Without knowing what you lifted last time, every session becomes a guess, and guesses tend to land on the same comfortable number.
 
-![LiftON shows your progress on every exercise so you can see what's moving and what's stuck](/blog/lifton-progress.jpg)
+![LiftON Gym shows your progress on every exercise so you can see what's moving and what's stuck](/blog/lifton-progress.jpg)
 
-That's why we built LiftON. It's your gym coach: it plans your workouts, remembers every set and **suggests the weight for your next one** based on what you did last time. You always know what "a little more" looks like today, so you stop repeating the same numbers.
+That's why we built LiftON Gym. It's your gym coach: it plans your workouts, remembers every set and **suggests the weight for your next one** based on what you did last time. You always know what "a little more" looks like today, so you stop repeating the same numbers.
 
 [[cta]]
 
@@ -76,6 +81,9 @@ That's why we built LiftON. It's your gym coach: it plans your workouts, remembe
 
 ### Why am I stuck at the same weight in the gym?
 Usually because the training isn't getting harder over time: lifts aren't tracked, sets stop too early, the weight jumps are too big, weekly volume is too low, or recovery (protein, calories, sleep) is lacking.
+
+### Is being stuck at the same weight for 2 weeks a plateau?
+Not yet. One or two flat weeks is normal: sleep, stress and food change from week to week. Call it a plateau when a lift hasn't gone up in weight or reps for 3 to 4 weeks in a row.
 
 ### How long does a lifting plateau last?
 If you fix the cause, most plateaus break within a few weeks. A lift that hasn't moved for 3 to 4 weeks despite tracking, effort and recovery needs a change in rep range or exercise.
