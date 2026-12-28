@@ -1,0 +1,24 @@
+# After each push to main, tell Bing which blog posts changed (IndexNow).
+# Waits for the Vercel deploy first so Bing fetches the new version.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["content/blog/**"]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Wait for Vercel deploy
+        run: sleep 180
+      - name: Submit changed posts
+        run: |
+          SLUGS=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- content/blog | sed -E 's#content/blog/(.*)\.md#/blog/\1#')
+          if [ -z "$SLUGS" ]; then node scripts/indexnow.mjs; else node scripts/indexnow.mjs /blog $SLUGS; fi

@@ -25,3 +25,7 @@ Next.js 16 + Tailwind 4. Deploys on Vercel from GitHub.
 - `lib/config.ts` all links/contacts
 - `components/*` page sections, `app/support` help center, `app/privacy`, `app/terms`
 - `app/api/subscribe` Android waitlist, `app/api/feedback` feedback form (both write to Supabase)
+
+## IndexNow (Bing)
+
+Pushing a change under `content/blog/` to main runs `.github/workflows/indexnow.yml`, which waits for the Vercel deploy and sends the changed post URLs to Bing via IndexNow. To send URLs by hand: `npm run indexnow` (whole sitemap) or `npm run indexnow -- /blog/some-post`. The key file is `public/6322aa3eb42516b70448f1e95ec02f7b.txt`; keep it.
