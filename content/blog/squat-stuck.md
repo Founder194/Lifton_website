@@ -53,7 +53,7 @@ Keep the variation for 6 to 8 weeks and progress it like your main squat.
 
 Legs are big muscles and need food and sleep to grow. Aim for about **1.6 g of protein per kg of body weight per day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)), enough calories to fuel training, and 7 to 9 hours of sleep. Always squat heavy with safety pins or a spotter.
 
-Bench stuck as well? See [how to break a bench press plateau](/blog/bench-press-stuck).
+Bench stuck as well? See [how to break a bench press plateau](/blog/bench-press-stuck). If your squat always slows at the same spot, read [squat sticking point](/blog/squat-sticking-point).
 
 ## When is it really a plateau?
 

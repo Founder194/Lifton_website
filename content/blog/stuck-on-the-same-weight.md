@@ -19,7 +19,7 @@ Stuck at the same weight for only 1 or 2 weeks? That's not a plateau yet. Sleep,
 
 If you can't answer that question because you don't have the numbers, that's your answer already. Start with fix number one.
 
-Stuck on one lift in particular? Read the guides for a [stuck bench press](/blog/bench-press-stuck) and a [stuck squat](/blog/squat-stuck). If your weights go up but your body doesn't change, read [stronger but not bigger](/blog/stronger-but-not-bigger).
+Stuck on one lift in particular? Read the guides for a [stuck bench press](/blog/bench-press-stuck) and a [stuck squat](/blog/squat-stuck). If your weights go up but your body doesn't change, read [stronger but not bigger](/blog/stronger-but-not-bigger). For a full checklist of why strength stalls, see [why am I not getting stronger](/blog/why-am-i-not-getting-stronger).
 
 ## 1. Track every set
 

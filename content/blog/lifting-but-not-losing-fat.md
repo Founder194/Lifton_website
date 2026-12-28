@@ -49,7 +49,7 @@ Body weight jumps around day to day with water, salt and food. Look at the weekl
 
 If your clothes fit looser and your waist is smaller but your weight is the same, you're probably losing fat and gaining a little muscle at the same time. That's common for people new to lifting, or back after a break. It's a good result, not a failure.
 
-If you're working out and dieting and *nothing* moves (scale, waist and photos) for 3 weeks, you're most likely eating more than you think. Weigh and log your food for 2 weeks, including drinks, oils and weekend meals, before you cut more.
+If you're working out and dieting and *nothing* moves (scale, waist and photos) for 3 weeks, you're most likely eating more than you think. Weigh and log your food for 2 weeks, including drinks, oils and weekend meals, before you cut more. More on this in [losing inches but not weight](/blog/losing-inches-not-weight).
 
 ## A simple fat-loss setup for lifters
 

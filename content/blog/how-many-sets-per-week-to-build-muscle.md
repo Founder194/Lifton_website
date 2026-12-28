@@ -4,6 +4,8 @@ description: How many sets per muscle per week you need to grow, what counts as 
 summary: Most lifters build muscle best with about 10 to 20 hard sets per muscle per week, split over at least two sessions. Each set should end close to failure, and the weight or reps should go up over time.
 date: 2026-12-11
 cover: /blog/lifton-suggested-weight.jpg
+related: how-many-sets-for-back-per-week, stronger-but-not-bigger, why-youre-not-gaining-muscle
+updated: 2026-12-28
 ---
 **Short answer:** for most lifters, about **10 to 20 hard sets per muscle per week**, split over at least two sessions, is a good target for building muscle. Start near the lower end and add sets only if you stop progressing.
 
@@ -24,6 +26,8 @@ That doesn't mean more is always better. At some point, extra sets just add fati
 This is where most people go wrong. Ten easy sets aren't worth ten hard ones. A set counts when you take it **close to failure**, finishing roughly 0 to 3 reps short of the point where you can't do another rep with good form.
 
 If you finish a set and could clearly have done 6 more reps, it doesn't really count toward your weekly number.
+
+Want the details for one muscle? See [how many sets for back per week](/blog/how-many-sets-for-back-per-week).
 
 ## How many reps per set?
 
@@ -53,15 +57,15 @@ Compound lifts train more than one muscle. A simple rule of thumb: count the set
 
 Hitting your weekly number only works if the sets get a little harder over time. If you do 15 sets a week with the same weights for six months, you'll stay the same. That's **progressive overload**: one more rep, or a little more weight, week after week.
 
-![LiftON suggests the weight for every set so you keep progressing](/blog/lifton-suggested-weight.jpg)
+![LiftON Gym suggests the weight for every set so you keep progressing](/blog/lifton-suggested-weight.jpg)
 
 If you've been training consistently and still aren't growing, sets are only one of the possible causes. Read [why you're not gaining muscle even though you train hard](/blog/why-youre-not-gaining-muscle) for the full list.
 
 [[cta]]
 
-## Let LiftON do the math
+## Let LiftON Gym do the math
 
-Counting sets per muscle, spreading them across the week and remembering what you lifted last time is a lot to keep in your head. LiftON is your gym coach: it builds a plan for your goal and schedule, spreads your training across every muscle, and tells you what to lift on each set so you keep progressing.
+Counting sets per muscle, spreading them across the week and remembering what you lifted last time is a lot to keep in your head. LiftON Gym is your gym coach: it builds a plan for your goal and schedule, spreads your training across every muscle, and suggests the weight for each set so you keep progressing.
 
 Want a quick example of a balanced workout for one muscle? See the [best shoulder exercises for wider shoulders](/blog/best-shoulder-exercises-for-wider-shoulders).
 
