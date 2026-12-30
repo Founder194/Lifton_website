@@ -25,6 +25,11 @@ export const SITE = {
 export function storeLink(where: string) {
   if (!SITE.oneLink) return SITE.appStore;
   const u = new URL(SITE.oneLink);
+  // Use the long OneLink (template id only). A short link like /vPVK/web keeps its own saved
+  // media source + campaign ("LiftON Website" / "web_untagged") and ignores our pid/c.
+  const templateId = u.pathname.split("/").filter(Boolean)[0];
+  u.pathname = `/${templateId}`;
+  u.search = "";
   u.searchParams.set("pid", "website");
   u.searchParams.set("c", where);
   return u.toString();
