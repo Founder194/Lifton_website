@@ -21,4 +21,6 @@ jobs:
       - name: Submit changed posts
         run: |
           SLUGS=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- content/blog | sed -E 's#content/blog/(.*)\.md#/blog/\1#')
+          TOOLS=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'app/tools/*/page.tsx' | sed -E 's#app(/tools/[^/]+)/page\.tsx#\1#')
+          SLUGS="$SLUGS $TOOLS"; SLUGS=$(echo $SLUGS)
           if [ -z "$SLUGS" ]; then node scripts/indexnow.mjs; else node scripts/indexnow.mjs /blog $SLUGS; fi
