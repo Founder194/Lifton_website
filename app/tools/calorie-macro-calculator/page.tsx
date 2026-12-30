@@ -42,7 +42,7 @@ export default function Page() {
             <li><strong>Carbs:</strong> the rest, to fuel your training.</li>
           </ul>
           <h2 id="adjust">How to adjust your numbers</h2>
-          <p>Weigh yourself most mornings and compare weekly averages. If nothing changes after 2 to 3 weeks, adjust by 100 to 200 calories. Lifting but the scale won&apos;t move? Read <Link href="/blog/lifting-but-not-losing-fat">lifting weights but not losing weight</Link> and <Link href="/blog/losing-inches-not-weight">losing inches but not weight</Link>. Getting stronger but not bigger? You may need to eat more: see <Link href="/blog/stronger-but-not-bigger">stronger but not bigger</Link>.</p>
+          <p>Weigh yourself most mornings and compare weekly averages. If nothing changes after 2 to 3 weeks, adjust by 100 to 200 calories. Lifting but the scale won&apos;t move? Read <Link href="/blog/lifting-but-not-losing-fat">lifting weights but not losing weight</Link> and <Link href="/blog/losing-inches-not-weight">losing inches but not weight</Link>. Getting stronger but not bigger? You may need to eat more: see <Link href="/blog/stronger-but-not-bigger">stronger but not bigger</Link>. Cutting? Read <Link href="/blog/how-many-calories-to-cut">how many calories to eat to cut</Link>, <Link href="/blog/how-much-protein-when-cutting">how much protein when cutting</Link> and <Link href="/blog/lose-fat-without-losing-muscle">how to lose fat without losing muscle</Link>.</p>
         </>
       }
     >

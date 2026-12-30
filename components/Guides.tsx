@@ -7,7 +7,11 @@ const GUIDES: [string, string][] = [
   ["/blog/bench-press-stuck", "Bench stuck? How to break a plateau"],
   ["/blog/stronger-but-not-bigger", "Getting stronger but not bigger?"],
   ["/blog/how-many-sets-for-back-per-week", "How many sets for back per week?"],
+  ["/blog/lifting-but-not-losing-fat", "Lifting but not losing weight?"],
+  ["/blog/lose-fat-without-losing-muscle", "How to lose fat without losing muscle"],
+  ["/blog/skinny-fat", "Skinny fat? Cut or bulk first"],
   ["/tools/strength-standards", "How much should I bench, squat and deadlift?"],
+  ["/tools/calorie-macro-calculator", "Calorie and macro calculator"],
   ["/tools/1rm-calculator", "Free 1RM calculator"],
   ["/tools/progressive-overload-calculator", "Progressive overload calculator"],
 ];

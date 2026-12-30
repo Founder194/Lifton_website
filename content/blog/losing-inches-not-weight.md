@@ -4,7 +4,7 @@ description: Getting leaner but not losing weight? Why your waist shrinks while 
 summary: If your waist and clothes are getting smaller but your weight isn't changing, you're most likely losing fat and gaining a little muscle at the same time, called body recomposition. It's common for people new to lifting, coming back after a break or carrying extra fat. It's a good sign as long as your waist keeps shrinking and your lifts go up. If waist, photos and scale all stay flat for 3 weeks, you're probably eating more than you think. A gym coach app like LiftON Gym plans your workouts and tracks calories and protein in one place, so you can see what's really changing.
 date: 2026-12-28
 cover: /blog/lifton-progress.jpg
-related: lifting-but-not-losing-fat, gym-6-months-no-results, how-long-to-see-results-from-lifting
+related: lifting-but-not-losing-fat, skinny-fat, gaining-weight-after-starting-gym
 updated: 2026-12-30
 ---
 Your jeans are looser. Your belt is on a new hole. A friend says you look leaner. Then you step on the scale and it shows the same number it did a month ago.
@@ -69,6 +69,8 @@ The usual causes:
 ## One plan for training and food
 
 Recomposition works when your training and your food point at the same goal. LiftON Gym is your gym coach, like a personal trainer in your pocket: it plans every workout and suggests the weight for each set so your lifts keep going up, and it tracks your calories and protein (you can even scan a meal with your camera), so you know whether the fat is really coming off.
+
+If you're not overweight but still look soft, read [skinny fat: how to fix it](/blog/skinny-fat). If the scale went *up* when you started lifting, see [gaining weight after starting the gym](/blog/gaining-weight-after-starting-gym).
 
 [[cta]]
 
