@@ -52,16 +52,16 @@ export default function OneRmPage() {
 
         <article className="prose-lift mt-14">
           <h2 id="what-is-1rm">What is a one-rep max?</h2>
-          <p>Your one-rep max is the heaviest weight you can lift once with good form. It's the standard way to measure strength on lifts like the bench press, squat and deadlift, and most programs set training weights as a percentage of it.</p>
-          <p>Testing a true max is tiring and riskier than a normal set, so most lifters estimate it from a harder set of 2 to 10 reps instead. That's what this calculator does.</p>
+          <p>Your one-rep max is the heaviest weight you can lift once with good form. It&apos;s the standard way to measure strength on lifts like the bench press, squat and deadlift, and most programs set training weights as a percentage of it.</p>
+          <p>Testing a true max is tiring and riskier than a normal set, so most lifters estimate it from a harder set of 2 to 10 reps instead. That&apos;s what this calculator does.</p>
           <h2 id="how-it-works">How this 1RM calculator works</h2>
           <p>It averages two well-known formulas: <strong>Epley</strong> (weight × (1 + reps ÷ 30)) and <strong>Brzycki</strong> (weight × 36 ÷ (37 − reps)). Both are most accurate when your set ends close to failure and has 10 reps or fewer. Results are rounded to the nearest 5 lb or 2.5 kg so you can load them on a bar.</p>
           <h2 id="how-to-use">How to use your 1RM to keep progressing</h2>
           <ul>
             <li><strong>Building muscle:</strong> do most sets at 65 to 85% of your max, roughly 6 to 15 reps.</li>
             <li><strong>Getting stronger:</strong> add some sets at 85 to 95%, about 2 to 6 reps.</li>
-            <li><strong>Progress:</strong> add a rep or a little weight each week. That's <Link href="/blog/progressive-overload-explained">progressive overload</Link>.</li>
-            <li><strong>Recheck</strong> your estimate every 4 to 6 weeks. If it hasn't moved, read <Link href="/blog/why-am-i-not-getting-stronger">why am I not getting stronger</Link>.</li>
+            <li><strong>Progress:</strong> add a rep or a little weight each week. That&apos;s <Link href="/blog/progressive-overload-explained">progressive overload</Link>.</li>
+            <li><strong>Recheck</strong> your estimate every 4 to 6 weeks. If it hasn&apos;t moved, read <Link href="/blog/why-am-i-not-getting-stronger">why am I not getting stronger</Link>.</li>
           </ul>
           <p>Stuck on one lift? See <Link href="/blog/bench-press-stuck">bench stuck</Link>, <Link href="/blog/squat-stuck">squat stuck</Link> or <Link href="/blog/stuck-on-the-same-weight">stuck at the same weight for months</Link>.</p>
           <p>Always lift heavy with safety pins or a spotter. This tool gives estimates for healthy adults and isn&apos;t medical advice.</p>

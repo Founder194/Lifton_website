@@ -31,7 +31,7 @@ Look at the last 4 weeks of a lift, not the last session. A bad day happens. A p
 
 Stuck at the same weight for only 1 or 2 weeks? That's not a plateau yet. Sleep, stress and food change from week to week. Keep going and look again after week 4.
 
-If you can't answer that question because you don't have the numbers, that's your answer already. (If you do have them, put a recent hard set into the [1RM calculator](/tools/1rm-calculator) and compare it with a month ago.) Start with fix number one.
+If you can't answer that question because you don't have the numbers, that's your answer already. (If you do have them, put a recent hard set into the [1RM calculator](/tools/1rm-calculator) and compare it with a month ago, and use the [progressive overload calculator](/tools/progressive-overload-calculator) to plan your next session.) Start with fix number one.
 
 Stuck on one lift in particular? Read the guides for a [stuck bench press](/blog/bench-press-stuck) and a [stuck squat](/blog/squat-stuck). If your weights go up but your body doesn't change, read [stronger but not bigger](/blog/stronger-but-not-bigger). For a full checklist of why strength stalls, see [why am I not getting stronger](/blog/why-am-i-not-getting-stronger). If months went by with nothing to show, read [6 months at the gym and no results](/blog/gym-6-months-no-results), and to check your back volume, see [how many sets for back per week](/blog/how-many-sets-for-back-per-week).
 

@@ -59,6 +59,8 @@ Sometimes you are getting stronger, just not on the number you're watching. You 
 
 **Fix:** look at the last 4 to 6 weeks of a lift, not one session. Count reps at a given weight, not only the heaviest single. A quick check: put a recent hard set into the [1RM calculator](/tools/1rm-calculator) every month and see if the estimate goes up. If nothing has moved for 3 to 4 weeks, it's a real plateau: read [stuck at the same weight for months](/blog/stuck-on-the-same-weight).
 
+Not sure if your numbers are good for your experience? Check [how much you should bench, squat and deadlift](/tools/strength-standards).
+
 ## A simple plan to start getting stronger again
 
 1. Pick 3 or 4 main lifts and keep them for 8 to 12 weeks.

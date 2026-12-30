@@ -7,7 +7,9 @@ const GUIDES: [string, string][] = [
   ["/blog/bench-press-stuck", "Bench stuck? How to break a plateau"],
   ["/blog/stronger-but-not-bigger", "Getting stronger but not bigger?"],
   ["/blog/how-many-sets-for-back-per-week", "How many sets for back per week?"],
+  ["/tools/strength-standards", "How much should I bench, squat and deadlift?"],
   ["/tools/1rm-calculator", "Free 1RM calculator"],
+  ["/tools/progressive-overload-calculator", "Progressive overload calculator"],
 ];
 
 export function Guides() {

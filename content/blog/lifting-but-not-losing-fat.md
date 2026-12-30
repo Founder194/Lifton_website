@@ -5,7 +5,7 @@ summary: Most people who lift but don't lose fat are eating about as much as the
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg
 related: gym-6-months-no-results, how-long-to-see-results-from-lifting, stronger-but-not-bigger
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 You lift four times a week. You're getting stronger. But the belly is still there, and the scale has barely moved in months.
 
@@ -31,7 +31,7 @@ A big post-gym meal or a weekend that undoes the week is the classic trap. The w
 
 ### 3. Protein is too low
 
-Protein keeps you full and protects your muscle while you're in a deficit. A good target is about **1.6 g per kg of body weight per day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)). For a 200 lb (91 kg) lifter, that's around 145 g a day.
+Protein keeps you full and protects your muscle while you're in a deficit. A good target is about **1.6 g per kg of body weight per day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)). For a 200 lb (91 kg) lifter, that's around 145 g a day. Get your own calorie and protein targets with the [calorie and macro calculator](/tools/calorie-macro-calculator).
 
 ### 4. You're barely moving outside the gym
 

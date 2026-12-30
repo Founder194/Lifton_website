@@ -65,6 +65,8 @@ New program every few weeks, a week off, a fresh start on Monday. Every restart 
 
 ## What 6 months of gym progress should look like
 
+To see where your lifts should be by now, use the [strength standards calculator](/tools/strength-standards).
+
 If you trained with a plan for 6 months, you should be able to see it in three places:
 
 - **Your logbook.** Your main lifts should be clearly heavier than in month one, often by a lot. Beginners can usually add weight or reps almost every week for months.

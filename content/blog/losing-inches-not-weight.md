@@ -5,6 +5,7 @@ summary: If your waist and clothes are getting smaller but your weight isn't cha
 date: 2026-12-28
 cover: /blog/lifton-progress.jpg
 related: lifting-but-not-losing-fat, gym-6-months-no-results, how-long-to-see-results-from-lifting
+updated: 2026-12-30
 ---
 Your jeans are looser. Your belt is on a new hole. A friend says you look leaner. Then you step on the scale and it shows the same number it did a month ago.
 
@@ -55,7 +56,7 @@ The usual causes:
 - "earning" extra food after workouts
 - moving much less outside the gym than you think
 
-**Fix:** weigh and log everything you eat for 2 weeks, then eat about 300 to 500 calories a day less than your average. Keep protein high: about **1.6 g per kg of body weight a day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)). For a full checklist, read [lifting weights but not losing weight](/blog/lifting-but-not-losing-fat).
+**Fix:** weigh and log everything you eat for 2 weeks, then eat about 300 to 500 calories a day less than your average. Keep protein high: about **1.6 g per kg of body weight a day** ([Morton and colleagues, 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)). For a full checklist, read [lifting weights but not losing weight](/blog/lifting-but-not-losing-fat). To set your targets, use the [calorie and macro calculator](/tools/calorie-macro-calculator).
 
 ## How to keep recomposing
 
