@@ -4,6 +4,7 @@ description: Training hard but not getting stronger? The 8 most common reasons y
 summary: Most lifters stop getting stronger because they don't add weight or reps on purpose, rarely train heavy, change exercises too often, stop sets too early, train each lift only once a week, or don't sleep and eat enough. Log every set, keep the same main lifts for 8 to 12 weeks, spend some sets in the 3 to 6 rep range, train each lift twice a week and add a rep or a little weight whenever you can. A gym coach app like LiftON Gym suggests the weight for every set, so you know exactly what to beat each workout.
 date: 2026-12-28
 cover: /blog/lifton-suggested-weight.jpg
+updated: 2026-12-30
 related: stuck-on-the-same-weight, bench-press-stuck, stronger-but-not-bigger
 ---
 You show up. You train hard. You leave sweaty and tired. But the weights on the bar are the same ones you were using two months ago, and some days they feel heavier.
@@ -56,7 +57,7 @@ Strength is built between workouts, not during them. Short sleep, a big calorie 
 
 Sometimes you are getting stronger, just not on the number you're watching. You might have added two reps at the same weight, or cleaned up your depth. That's strength too.
 
-**Fix:** look at the last 4 to 6 weeks of a lift, not one session. Count reps at a given weight, not only the heaviest single. If nothing has moved for 3 to 4 weeks, it's a real plateau: read [stuck at the same weight for months](/blog/stuck-on-the-same-weight).
+**Fix:** look at the last 4 to 6 weeks of a lift, not one session. Count reps at a given weight, not only the heaviest single. A quick check: put a recent hard set into the [1RM calculator](/tools/1rm-calculator) every month and see if the estimate goes up. If nothing has moved for 3 to 4 weeks, it's a real plateau: read [stuck at the same weight for months](/blog/stuck-on-the-same-weight).
 
 ## A simple plan to start getting stronger again
 

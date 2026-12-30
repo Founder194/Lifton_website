@@ -7,6 +7,7 @@ import { PhotoCta } from "@/components/PhotoCta";
 import { FaqSection, FAQS } from "@/components/Faq";
 import { Community, Waitlist } from "@/components/Community";
 import { Footer } from "@/components/Footer";
+import { Guides } from "@/components/Guides";
 import { SITE } from "@/lib/config";
 
 export default function Home() {
@@ -22,6 +23,7 @@ export default function Home() {
         <Features />
         <Showcase />
         <How />
+        <Guides />
         <FaqSection />
         <Community />
         <Waitlist />

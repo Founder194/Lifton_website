@@ -5,11 +5,24 @@ summary: You can get stronger without getting bigger when most of your training 
 date: 2026-12-20
 cover: /blog/lifton-progress.jpg
 related: gym-6-months-no-results, how-many-sets-per-week-to-build-muscle, how-long-to-see-results-from-lifting
-updated: 2026-12-28
+updated: 2026-12-30
+plan: LiftON Gym plans 10+ hard sets for every muscle each week, mixes heavy and moderate rep work and suggests the weight for every set, so your strength finally turns into size.
 ---
 Your bench is up. Your squat is up. You're objectively stronger than you were six months ago. And yet your shirts fit the same and your arms look the same.
 
 That gap between strength and size confuses a lot of lifters. It's real, it's common, and it's fixable.
+
+
+**At a glance: training for strength vs size**
+
+| | For strength | For size |
+|---|---|---|
+| Reps per set | 1 to 6 | 6 to 15 |
+| Hard sets per muscle per week | 5 to 10 | 10 to 20 |
+| Exercises | A few main lifts | Main lifts + isolation work |
+| Food | Maintenance is fine | Small calorie surplus, high protein |
+
+[[plan]]
 
 ## Why strength and size don't always match
 
@@ -52,7 +65,7 @@ If you lost some fat while getting stronger, you may have built muscle and still
 5. Eat enough to slowly gain weight if size is the goal.
 6. Keep progressing: more reps or a little more weight over time.
 
-If you've been going for months and nothing changed at all, start with [6 months at the gym and no results](/blog/gym-6-months-no-results). For a realistic timeline, see [how long it takes to see results from lifting](/blog/how-long-to-see-results-from-lifting).
+If you've been going for months and nothing changed at all, start with [6 months at the gym and no results](/blog/gym-6-months-no-results). If your lifts stopped going up too, read [stuck at the same weight for months](/blog/stuck-on-the-same-weight) or [bench stuck](/blog/bench-press-stuck). For back volume, see [how many sets for back per week](/blog/how-many-sets-for-back-per-week). For a realistic timeline, see [how long it takes to see results from lifting](/blog/how-long-to-see-results-from-lifting).
 
 ## The plan is the hard part
 

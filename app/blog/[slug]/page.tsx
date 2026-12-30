@@ -79,7 +79,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </div>
         )}
         <article className="prose-lift mt-8">
-          <Markdown source={p.body} />
+          <Markdown source={p.body} plan={p.plan} slug={p.slug} />
         </article>
         <BlogCta where="blog_end" />
         <div className="card mt-10 flex gap-4 p-6">

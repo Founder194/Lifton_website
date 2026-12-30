@@ -3,13 +3,27 @@ title: Stuck at the Same Weight for Months? 7 Fixes
 description: Lifting the same weight for months? Why you're stuck at the same weight in the gym, how to tell if it's a real plateau, and 7 fixes that work.
 summary: Most lifting plateaus come from not tracking lifts, jumping weight too fast, stopping sets too early, too little volume, or poor recovery. Log every set, progress reps before weight, take sets close to failure, do 10+ weekly sets per muscle, and eat and sleep enough. If a lift is still stuck after 3 to 4 weeks, change the rep range or swap in a similar exercise. The easiest fix is a plan that gets a little harder every week: a gym coach app like LiftON Gym plans every workout and pushes you to beat last week.
 date: 2026-12-13
-updated: 2026-12-28
+updated: 2026-12-30
 cover: /blog/lifton-progress.jpg
 related: bench-press-stuck, squat-stuck, gym-6-months-no-results
+plan: LiftON Gym keeps every set, compares it with last week and suggests the weight and reps for your next set, so you never repeat the same workout by accident.
 ---
 You've been benching the same weight since summer. Every week you load the bar, grind out the same reps, and leave. You're not skipping sessions. You're just… stuck.
 
 This is the most common place to be after 1 to 3 years of lifting. The fast beginner gains are gone, and what used to work stops working. The fix is usually not a new program from the internet. It's finding which of a few things is holding the lift back.
+
+
+**At a glance: plateau checklist**
+
+| Check | Stuck if | Fix |
+|---|---|---|
+| Tracking | You don't know last week's numbers | Log every working set |
+| Progression | Same weight and reps for 3 to 4 weeks | Add reps first, then weight |
+| Effort | Sets end with 4+ reps left | Stop 1 to 3 reps from failure |
+| Volume | Under 10 hard sets per muscle a week | Add 2 sets a week |
+| Recovery | Under 7 hours sleep, low protein | Sleep 7 to 9 hours, ~1.6 g/kg protein |
+
+[[plan]]
 
 ## First, is it really a plateau?
 
@@ -17,9 +31,9 @@ Look at the last 4 weeks of a lift, not the last session. A bad day happens. A p
 
 Stuck at the same weight for only 1 or 2 weeks? That's not a plateau yet. Sleep, stress and food change from week to week. Keep going and look again after week 4.
 
-If you can't answer that question because you don't have the numbers, that's your answer already. Start with fix number one.
+If you can't answer that question because you don't have the numbers, that's your answer already. (If you do have them, put a recent hard set into the [1RM calculator](/tools/1rm-calculator) and compare it with a month ago.) Start with fix number one.
 
-Stuck on one lift in particular? Read the guides for a [stuck bench press](/blog/bench-press-stuck) and a [stuck squat](/blog/squat-stuck). If your weights go up but your body doesn't change, read [stronger but not bigger](/blog/stronger-but-not-bigger). For a full checklist of why strength stalls, see [why am I not getting stronger](/blog/why-am-i-not-getting-stronger).
+Stuck on one lift in particular? Read the guides for a [stuck bench press](/blog/bench-press-stuck) and a [stuck squat](/blog/squat-stuck). If your weights go up but your body doesn't change, read [stronger but not bigger](/blog/stronger-but-not-bigger). For a full checklist of why strength stalls, see [why am I not getting stronger](/blog/why-am-i-not-getting-stronger). If months went by with nothing to show, read [6 months at the gym and no results](/blog/gym-6-months-no-results), and to check your back volume, see [how many sets for back per week](/blog/how-many-sets-for-back-per-week).
 
 ## 1. Track every set
 

@@ -6,6 +6,8 @@
 // summary: ...        (2-3 sentence direct answer shown at the top; AI search quotes this)
 // cover: /blog/xyz.jpg  (optional)
 // draft: true           (optional, hides the post)
+// plan: text for the "Get this plan in LiftON Gym" box, placed with a line [[plan]]
+// Tables: lines starting with | (header row, then |---| row, then rows).
 // related: slug-a, slug-b, slug-c  (optional, the 'Keep reading' links; else the newest posts)
 // ---
 // Body supports: ## / ### headings, paragraphs, - lists, 1. lists, **bold**, *italic*,
@@ -17,7 +19,7 @@ import path from "node:path";
 const DIR = path.join(process.cwd(), "content/blog");
 
 export type Faq = { q: string; a: string };
-export type Post = { slug: string; title: string; description: string; summary?: string; date: string; updated: string; cover?: string; draft: boolean; related: string[]; body: string; faqs: Faq[]; minutes: number };
+export type Post = { slug: string; title: string; description: string; summary?: string; date: string; updated: string; cover?: string; draft: boolean; related: string[]; plan?: string; body: string; faqs: Faq[]; minutes: number };
 
 /** Markdown inline -> plain text (for structured data). */
 export function plain(md: string) {
@@ -57,6 +59,7 @@ function parse(file: string): Post {
     updated: meta.updated || meta.date,
     cover: meta.cover || undefined,
     draft: meta.draft === "true",
+    plan: meta.plan || undefined,
     related: (meta.related || "").split(",").map((s) => s.trim()).filter(Boolean),
     body,
     faqs: faqsOf(body),

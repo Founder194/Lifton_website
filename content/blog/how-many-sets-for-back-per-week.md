@@ -1,14 +1,27 @@
 ---
-title: How Many Sets for Back per Week to Grow?
+title: How Many Sets for Back per Week? (2027 Guide)
 description: How many sets for back per week? A simple guide to weekly back volume for width and thickness, with a sample split for lats, upper back and rear delts.
 summary: Most lifters grow their back well with about 10 to 20 hard sets per week, split over 2 sessions. Start around 10 to 12 sets if you're newer or stuck, and add sets slowly if your back stops progressing. Split them between vertical pulls for width (pull-ups, pulldowns) and rows for thickness, and take most sets within 1 to 3 reps of failure. A gym coach app like LiftON Gym plans enough back sets every week and suggests the weight for each one.
 date: 2026-12-28
 cover: /blog/lifton-workout-plan.jpg
 related: how-many-sets-per-week-to-build-muscle, stronger-but-not-bigger, why-youre-not-gaining-muscle
+plan: LiftON Gym plans your back sets across the week, balances pulldowns, rows and rear delts, and suggests the weight for every set, so your back gets the work it needs to grow.
+updated: 2026-12-30
 ---
 Your back is one of the biggest muscle groups you have, and one of the easiest to under-train. You can't see it in the mirror, and a couple of sets of pulldowns at the end of the workout feels like enough.
 
 It usually isn't. Here's how many sets your back needs per week, and how to split them.
+
+
+**At a glance: weekly back sets**
+
+| Your level | Hard back sets per week | Sessions |
+|---|---|---|
+| First year or coming back | 10 to 12 | 2 |
+| 1 to 3 years, back still growing | 12 to 16 | 2 |
+| 1 to 3 years, back stuck | 14 to 20 | 2 to 3 |
+
+[[plan]]
 
 ## The short answer: 10 to 20 sets a week
 
@@ -58,7 +71,7 @@ Add sets only when you need them. Start at the low end and:
 - **Add 2 sets a week** if your back lifts have been flat for 3 to 4 weeks while you're sleeping and eating well.
 - **Remove sets** if your back is still sore at the next session, your lifts are going backwards or your elbows and shoulders ache.
 
-Getting stronger on rows but your back looks the same? Read [stronger but not bigger](/blog/stronger-but-not-bigger). For every other muscle, see [how many sets per week to build muscle](/blog/how-many-sets-per-week-to-build-muscle).
+Getting stronger on rows but your back looks the same? Read [stronger but not bigger](/blog/stronger-but-not-bigger). Lifts stuck everywhere? See [stuck at the same weight for months](/blog/stuck-on-the-same-weight), and if it's been months with no visible change, read [6 months at the gym and no results](/blog/gym-6-months-no-results). A stronger back also helps your bench: see [bench stuck](/blog/bench-press-stuck). For every other muscle, see [how many sets per week to build muscle](/blog/how-many-sets-per-week-to-build-muscle).
 
 ## Common back training mistakes
 

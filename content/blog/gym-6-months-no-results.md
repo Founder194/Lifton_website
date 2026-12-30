@@ -5,11 +5,24 @@ summary: Most people who see no results after 6 months of gym are training witho
 date: 2026-12-20
 cover: /blog/lifton-workout-plan.jpg
 related: stuck-on-the-same-weight, how-long-to-see-results-from-lifting, stronger-but-not-bigger
-updated: 2026-12-28
+updated: 2026-12-30
+plan: LiftON Gym builds your plan for your goal, trains every muscle twice a week and suggests the weight for every set, and it tracks your calories and protein, so the next 6 months look different.
 ---
 Six months ago you started going to the gym. You've been consistent. You've sweated, you've been sore, you've skipped nights out. And when you look in the mirror, you look… about the same.
 
 That's frustrating, and it's also really common. The good news: six months of showing up means you've already done the hardest part. You just need to point that effort in the right direction.
+
+
+**At a glance: 6-month progress check**
+
+| Area | On track after 6 months | If it hasn't moved |
+|---|---|---|
+| Main lifts | Clearly heavier than month 1 | You need a plan with progressive overload |
+| Measurements | Arms, chest, shoulders up | Add sets and eat more protein |
+| Photos | Obvious change side by side | Check food and weekly sets |
+| Waist | Smaller (if cutting) | Track food for 2 weeks |
+
+[[plan]]
 
 ## 1. You're training without a plan
 
@@ -58,7 +71,7 @@ If you trained with a plan for 6 months, you should be able to see it in three p
 - **Your measurements.** A beginner who eats enough protein and calories can often add around 1 to 2 pounds of muscle a month in the first year. Arms, shoulders and chest measurements should be up.
 - **Your photos.** Side by side with a month-one photo in the same light, the change should be obvious, even if you can't see it in the mirror day to day.
 
-If none of these moved, the problem isn't you or your genetics. It's almost always one of the 7 reasons above, and most often the first two: no plan and the same weights every week. That's [progressive overload](/blog/progressive-overload-explained) missing. If your lifts did go up but you don't look bigger, read [stronger but not bigger](/blog/stronger-but-not-bigger). If your lifts are frozen too, see [stuck at the same weight for months](/blog/stuck-on-the-same-weight).
+If none of these moved, the problem isn't you or your genetics. It's almost always one of the 7 reasons above, and most often the first two: no plan and the same weights every week. That's [progressive overload](/blog/progressive-overload-explained) missing. If your lifts did go up but you don't look bigger, read [stronger but not bigger](/blog/stronger-but-not-bigger). If your lifts are frozen too, see [stuck at the same weight for months](/blog/stuck-on-the-same-weight). Bench in particular? Read [bench stuck](/blog/bench-press-stuck). Not sure you're doing enough work? See [how many sets for back per week](/blog/how-many-sets-for-back-per-week).
 
 ## What to do this week
 
